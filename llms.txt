@@ -6,38 +6,38 @@ Tiny Wilds (App Store name: Tiny Wilds: Animal Widgets) is made by Josh Mazza an
 
 ## About the app
 
-- [Tiny Wilds: an animated wildlife widget for iPhone](https://joshjmazza.github.io/tinywilds/): Tiny Wilds puts a living painted wildlife scene on your iPhone Home Screen and Lock Screen, with animals wandering through. Pay once: no subscription, no ads.
-- [Tiny Wilds questions and answers: price, privacy, widgets](https://joshjmazza.github.io/tinywilds/faq/): Is Tiny Wilds free? Does it have a subscription or ads? Does the widget really move? Which iPhones does it work on? Plain answers.
-- [Tiny Wilds pricing: free, with packs you buy once](https://joshjmazza.github.io/tinywilds/pricing/): Tiny Wilds is free with no subscription. In the US, packs are $3.99 each and a pass for everything is $12.99 until 31 January 2027.
-- [Tiny Wilds press kit: fact sheet, pictures and video](https://joshjmazza.github.io/tinywilds/press/): The Tiny Wilds press kit: what the app is, a fact sheet, prices, screenshots, the icon, a preview video and a contact address.
+- [Tiny Wilds: an animated wildlife widget for iPhone](https://tinywilds.app/): Tiny Wilds puts a living painted wildlife scene on your iPhone Home Screen and Lock Screen, with animals wandering through. Pay once: no subscription, no ads.
+- [Tiny Wilds questions and answers: price, privacy, widgets](https://tinywilds.app/faq/): Is Tiny Wilds free? Does it have a subscription or ads? Does the widget really move? Which iPhones does it work on? Plain answers.
+- [Tiny Wilds pricing: free, with packs you buy once](https://tinywilds.app/pricing/): Tiny Wilds is free with no subscription. In the US, packs are $3.99 each and a pass for everything is $12.99 until 31 January 2027.
+- [Tiny Wilds press kit: fact sheet, pictures and video](https://tinywilds.app/press/): The Tiny Wilds press kit: what the app is, a fact sheet, prices, screenshots, the icon, a preview video and a contact address.
 
 ## Animals
 
-- [Tiny Wilds animals: seven painted visitors for your iPhone widget](https://joshjmazza.github.io/tinywilds/animals/): The seven animals that walk through the Tiny Wilds widget: roe deer, red fox, grey wolf, brown bear, giraffe, African elephant and lion. How common each is, and when it comes.
-- [Roe Deer: a painted visitor in the Tiny Wilds widget](https://joshjmazza.github.io/tinywilds/animals/roe-deer/): The roe deer in Tiny Wilds, the wildlife widget for iPhone: a common visitor, most often about at dawn and at dusk. Where it lives, how to get it, and two facts.
-- [Red Fox: a painted visitor in the Tiny Wilds widget](https://joshjmazza.github.io/tinywilds/animals/red-fox/): The red fox in Tiny Wilds, the wildlife widget for iPhone: an uncommon visitor, most often about at dawn, at dusk and at night. Where it lives, how to get it, and two facts.
-- [Grey Wolf: a painted visitor in the Tiny Wilds widget](https://joshjmazza.github.io/tinywilds/animals/grey-wolf/): The grey wolf in Tiny Wilds, the wildlife widget for iPhone: an uncommon visitor, most often about at dawn, at dusk and at night. Where it lives, how to get it, and two facts.
-- [Brown Bear: a painted visitor in the Tiny Wilds widget](https://joshjmazza.github.io/tinywilds/animals/brown-bear/): The brown bear in Tiny Wilds, the wildlife widget for iPhone: a rare visitor, most often about at dawn, by day and at dusk. Where it lives, how to get it, and two facts.
-- [Giraffe: a painted visitor in the Tiny Wilds widget](https://joshjmazza.github.io/tinywilds/animals/giraffe/): The giraffe in Tiny Wilds, the wildlife widget for iPhone: a common visitor, most often about at dawn and by day. Where it lives, how to get it, and two facts.
-- [African Elephant: a painted visitor in the Tiny Wilds widget](https://joshjmazza.github.io/tinywilds/animals/african-elephant/): The elephant in Tiny Wilds, the wildlife widget for iPhone: an uncommon visitor, most often about at dawn, by day and at dusk. Where it lives, how to get it, and two facts.
-- [Lion: a painted visitor in the Tiny Wilds widget](https://joshjmazza.github.io/tinywilds/animals/lion/): The lion in Tiny Wilds, the wildlife widget for iPhone: a rare visitor, most often about at dawn and at dusk. Where it lives, how to get it, and two facts.
+- [Tiny Wilds animals: seven painted visitors for your iPhone widget](https://tinywilds.app/animals/): The seven animals that walk through the Tiny Wilds widget: roe deer, red fox, grey wolf, brown bear, giraffe, African elephant and lion. How common each is, and when it comes.
+- [Roe Deer: a painted visitor in the Tiny Wilds widget](https://tinywilds.app/animals/roe-deer/): The roe deer in Tiny Wilds, the wildlife widget for iPhone: a common visitor, most often about at dawn and at dusk. Where it lives, how to get it, and two facts.
+- [Red Fox: a painted visitor in the Tiny Wilds widget](https://tinywilds.app/animals/red-fox/): The red fox in Tiny Wilds, the wildlife widget for iPhone: an uncommon visitor, most often about at dawn, at dusk and at night. Where it lives, how to get it, and two facts.
+- [Grey Wolf: a painted visitor in the Tiny Wilds widget](https://tinywilds.app/animals/grey-wolf/): The grey wolf in Tiny Wilds, the wildlife widget for iPhone: an uncommon visitor, most often about at dawn, at dusk and at night. Where it lives, how to get it, and two facts.
+- [Brown Bear: a painted visitor in the Tiny Wilds widget](https://tinywilds.app/animals/brown-bear/): The brown bear in Tiny Wilds, the wildlife widget for iPhone: a rare visitor, most often about at dawn, by day and at dusk. Where it lives, how to get it, and two facts.
+- [Giraffe: a painted visitor in the Tiny Wilds widget](https://tinywilds.app/animals/giraffe/): The giraffe in Tiny Wilds, the wildlife widget for iPhone: a common visitor, most often about at dawn and by day. Where it lives, how to get it, and two facts.
+- [African Elephant: a painted visitor in the Tiny Wilds widget](https://tinywilds.app/animals/african-elephant/): The elephant in Tiny Wilds, the wildlife widget for iPhone: an uncommon visitor, most often about at dawn, by day and at dusk. Where it lives, how to get it, and two facts.
+- [Lion: a painted visitor in the Tiny Wilds widget](https://tinywilds.app/animals/lion/): The lion in Tiny Wilds, the wildlife widget for iPhone: a rare visitor, most often about at dawn and at dusk. Where it lives, how to get it, and two facts.
 
 ## Scenes
 
-- [Tiny Wilds scenes: three painted landscapes for your iPhone widget](https://joshjmazza.github.io/tinywilds/scenes/): The three living scenes of the Tiny Wilds widget: Mountain Meadow, Winter Pines and Golden Savanna. What each looks like, who visits, and how to get it.
-- [Mountain Meadow: a living painted scene for your iPhone widget](https://joshjmazza.github.io/tinywilds/scenes/mountain-meadow/): Mountain Meadow in Tiny Wilds: dawn over a quiet clearing among the pines. Who visits, what it looks like at night, and how to get it.
-- [Winter Pines: a living painted scene for your iPhone widget](https://joshjmazza.github.io/tinywilds/scenes/winter-pines/): Winter Pines in Tiny Wilds: blue hour in a snowy clearing, with snow drifting down. Who visits, what it looks like at night, and how to get it.
-- [Golden Savanna: a living painted scene for your iPhone widget](https://joshjmazza.github.io/tinywilds/scenes/golden-savanna/): Golden Savanna in Tiny Wilds: late light over the long grass, beneath a lone acacia. Who visits, what it looks like at night, and how to get it.
+- [Tiny Wilds scenes: three painted landscapes for your iPhone widget](https://tinywilds.app/scenes/): The three living scenes of the Tiny Wilds widget: Mountain Meadow, Winter Pines and Golden Savanna. What each looks like, who visits, and how to get it.
+- [Mountain Meadow: a living painted scene for your iPhone widget](https://tinywilds.app/scenes/mountain-meadow/): Mountain Meadow in Tiny Wilds: dawn over a quiet clearing among the pines. Who visits, what it looks like at night, and how to get it.
+- [Winter Pines: a living painted scene for your iPhone widget](https://tinywilds.app/scenes/winter-pines/): Winter Pines in Tiny Wilds: blue hour in a snowy clearing, with snow drifting down. Who visits, what it looks like at night, and how to get it.
+- [Golden Savanna: a living painted scene for your iPhone widget](https://tinywilds.app/scenes/golden-savanna/): Golden Savanna in Tiny Wilds: late light over the long grass, beneath a lone acacia. Who visits, what it looks like at night, and how to get it.
 
 ## Guides
 
-- [iPhone widget guides: Home Screen, Lock Screen and colours](https://joshjmazza.github.io/tinywilds/guides/): Step-by-step guides to iPhone widgets on iOS 26: add a widget to the Home Screen, add one to the Lock Screen, and fix widget colours that look wrong.
-- [How to add a widget to the iPhone Home Screen (iOS 26)](https://joshjmazza.github.io/tinywilds/guides/add-a-widget-to-the-iphone-home-screen/): To add a widget to an iPhone Home Screen, touch and hold an empty part of the screen until the icons jiggle, tap Edit, tap Add Widget, find the app, choose a size and tap Add Widget.
-- [How to add a widget to the iPhone Lock Screen (iOS 26)](https://joshjmazza.github.io/tinywilds/guides/add-a-widget-to-the-iphone-lock-screen/): To add a widget to an iPhone Lock Screen, touch and hold the Lock Screen, tap Customize, tap Add Widgets, and choose the app and the widget. The steps below use Tiny Wilds as the example.
-- [Why a widget's colours look wrong on iPhone, and how to fix it](https://joshjmazza.github.io/tinywilds/guides/widget-colours-look-wrong-on-iphone/): A widget's colours can look wrong when the Home Screen is set to a tinted or clear look, because iOS then changes how every widget is drawn.
+- [iPhone widget guides: Home Screen, Lock Screen and colours](https://tinywilds.app/guides/): Step-by-step guides to iPhone widgets on iOS 26: add a widget to the Home Screen, add one to the Lock Screen, and fix widget colours that look wrong.
+- [How to add a widget to the iPhone Home Screen (iOS 26)](https://tinywilds.app/guides/add-a-widget-to-the-iphone-home-screen/): To add a widget to an iPhone Home Screen, touch and hold an empty part of the screen until the icons jiggle, tap Edit, tap Add Widget, find the app, choose a size and tap Add Widget.
+- [How to add a widget to the iPhone Lock Screen (iOS 26)](https://tinywilds.app/guides/add-a-widget-to-the-iphone-lock-screen/): To add a widget to an iPhone Lock Screen, touch and hold the Lock Screen, tap Customize, tap Add Widgets, and choose the app and the widget. The steps below use Tiny Wilds as the example.
+- [Why a widget's colours look wrong on iPhone, and how to fix it](https://tinywilds.app/guides/widget-colours-look-wrong-on-iphone/): A widget's colours can look wrong when the Home Screen is set to a tinted or clear look, because iOS then changes how every widget is drawn.
 
 ## Help and policies
 
-- [Tiny Wilds help: widgets, purchases and fixes](https://joshjmazza.github.io/tinywilds/support/): Help for Tiny Wilds: adding the widget to your Home Screen and Lock Screen, changing the scene, restoring purchases, Family Sharing, and fixes.
-- [Tiny Wilds privacy policy](https://joshjmazza.github.io/tinywilds/privacy/): Tiny Wilds collects nothing: no account, no analytics, no advertising. The whole privacy policy, in one short page.
-- [Tiny Wilds terms of use](https://joshjmazza.github.io/tinywilds/terms/): The terms of use for Tiny Wilds, the wildlife widget app for iPhone.
+- [Tiny Wilds help: widgets, purchases and fixes](https://tinywilds.app/support/): Help for Tiny Wilds: adding the widget to your Home Screen and Lock Screen, changing the scene, restoring purchases, Family Sharing, and fixes.
+- [Tiny Wilds privacy policy](https://tinywilds.app/privacy/): Tiny Wilds collects nothing: no account, no analytics, no advertising. The whole privacy policy, in one short page.
+- [Tiny Wilds terms of use](https://tinywilds.app/terms/): The terms of use for Tiny Wilds, the wildlife widget app for iPhone.
