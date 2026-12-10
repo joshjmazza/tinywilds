@@ -31,9 +31,14 @@ Tiny Wilds (App Store name: Tiny Wilds: Animal Widgets) is made by Josh Mazza an
 
 ## Guides
 
-- [iPhone widget guides: Home Screen, Lock Screen and colours](https://tinywilds.app/guides/): Step-by-step guides to iPhone widgets on iOS 26: add a widget to the Home Screen, add one to the Lock Screen, and fix widget colours that look wrong.
+- [iPhone widget guides: add, edit, resize, stack and remove](https://tinywilds.app/guides/): Step-by-step guides to iPhone widgets on iOS 26: add, edit, resize, stack and remove a widget on the Home Screen or Lock Screen, and fix colours that look wrong.
 - [How to add a widget to the iPhone Home Screen (iOS 26)](https://tinywilds.app/guides/add-a-widget-to-the-iphone-home-screen/): To add a widget to an iPhone Home Screen, touch and hold an empty part of the screen until the icons jiggle, tap Edit, tap Add Widget, find the app, choose a size and tap Add Widget.
 - [How to add a widget to the iPhone Lock Screen (iOS 26)](https://tinywilds.app/guides/add-a-widget-to-the-iphone-lock-screen/): To add a widget to an iPhone Lock Screen, touch and hold the Lock Screen, tap Customize, tap Add Widgets, and choose the app and the widget. The steps below use Tiny Wilds as the example.
+- [How to edit a widget on iPhone (iOS 26)](https://tinywilds.app/guides/edit-a-widget-on-iphone/): To edit a widget on iPhone, touch and hold the widget and tap Edit Widget. A card opens with that widget's own options; change them and tap outside the card to finish.
+- [How to change a widget's size on iPhone (iOS 26)](https://tinywilds.app/guides/change-a-widget-size-on-iphone/): To change a widget's size on iPhone, touch and hold the widget and tap one of the size icons at the top of the menu. The widget changes size at once, and you do not have to remove it and add it again.
+- [How to make a widget stack on iPhone (iOS 26)](https://tinywilds.app/guides/make-a-widget-stack-on-iphone/): To make a widget stack on iPhone, touch and hold an empty part of the Home Screen until the icons jiggle, drag one widget on top of another of the same size, and tap Done.
+- [How to remove a widget from the iPhone Home Screen (iOS 26)](https://tinywilds.app/guides/remove-a-widget-from-the-iphone-home-screen/): To remove a widget from an iPhone Home Screen, touch and hold the widget, tap Remove Widget, then tap Remove. Removing a widget does not delete the app or anything in it.
+- [How to remove a widget from the iPhone Lock Screen (iOS 26)](https://tinywilds.app/guides/remove-a-widget-from-the-iphone-lock-screen/): To remove a widget from an iPhone Lock Screen, touch and hold the Lock Screen, tap Customize, tap the row of widgets, tap the minus on the widget you want gone, and tap Done.
 - [Why a widget's colours look wrong on iPhone, and how to fix it](https://tinywilds.app/guides/widget-colours-look-wrong-on-iphone/): A widget's colours can look wrong when the Home Screen is set to a tinted or clear look, because iOS then changes how every widget is drawn.
 
 ## Help and policies
